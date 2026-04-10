@@ -1,0 +1,156 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0px;
+    padding: 0;
+   
+}
+.logo-section{
+    display: flex;                          
+    align-items: center;
+    padding: 20px;
+}
+.logo-section img {
+  width: 80px;
+  margin-left: 10px;
+}
+.logo-section h1{
+    color:white;
+    font-size: 30px;
+    margin-left: 5px;
+
+}
+input{
+    margin-left: 50px;
+    width: 800px;
+    padding: 6px;
+    font-size: 16px;
+    border-radius: 30px;
+}
+.explore{
+   font-style: italic;
+   font-size: 15px;
+   padding-left: 20px;
+   color: yellowgreen;  
+   font-weight: 100px;
+  }
+.logo-section{
+    background-color: #2874f0;
+    width: 100%;
+    
+}
+.login{
+    margin-left: 40px;
+    gap: 20px;
+    width: 90px;
+    height:30px ;
+    font-size: 15px;
+    background-color:aquamarine;
+}
+.cart{
+    margin-left: 110px;
+    gap: 20px;
+    width: 90px;
+    height:30px ;
+    font-size: 15px;
+    background-color:aquamarine;
+    border-radius: 100px;
+}
+.navbar{
+    background: #f1f1f1;
+    padding: 15px;
+
+}
+.navbar a{
+    padding-left: 30px;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+.container{
+    margin-left: 120px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 20px;
+}
+.item{
+    width: 20%;
+    padding: 15px;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: white;
+    border: 2px solid grey;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px;
+}
+.item img{
+    width: 200px;
+    height: 180px;
+    object-fit: contain;
+}
+.title{
+    font-size: 13px bold;
+    margin-top: 5px;
+}
+.offer{
+    color: green;
+    margin-top: 5px;
+}
+.org-price{
+    text-decoration: line-through;
+    margin-top: 5px;
+}
+.rating{
+    color: green;
+    margin-top: 5px;
+}
+h2{
+    font-size: 20px;
+    margin-top: 5px;
+}
+.footer{
+    background-color: #000;
+    color: white;
+    padding: 40px 60px;
+    font-family: arial,sans-serif;
+
+}
+
+.container-col{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-left{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+    flex:2;
+
+}
+
+.footer-col h4 {
+font-size: 13px;
+color: #363535;
+margin-bottom: 15px;
+}
+
+.footer-col a{
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+ 
+.footer-btm{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 15px;
+}
